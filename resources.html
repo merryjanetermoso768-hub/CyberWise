@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberWise | Safety Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="nav container">
+        <a class="logo" href="index.html">🛡 CyberWise</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="content.html">Cyber Threats</a>
+            <a class="active" href="resources.html">Safety Guide</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow">PAGE 03 | PUT IT INTO PRACTICE</p>
+            <h1>Your Personal<br>
+                <span>Security Checklist.</span>
+            </h1>
+            <p>
+                Small actions can make a big difference.
+                Follow these simple steps to improve your
+                online security.
+            </p>
+        </div>
+    </section>
+
+   
+<section class="section container">
+    <div class="section-heading">
+        <p class="eyebrow">EVERYDAY CHECKLIST</p>
+        <h2>Build Your Cyber-Safe Routine.</h2>
+        <p>Check each action as you complete it.</p>
+    </div>
+
+    <div class="checklist-card">
+
+        <h3>Cybersecurity Safety Checklist</h3>
+
+        <div class="progress-track">
+            <div id="progress-fill"></div>
+        </div>
+
+        <p id="progress-label">0 of 8 completed</p>
+
+        <div class="check-items">
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Use Strong Passwords</strong>
+                    <small>Use unique passwords for important accounts.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Enable Multi-Factor Authentication</strong>
+                    <small>Add another verification step to your accounts.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Update Devices and Applications</strong>
+                    <small>Install security updates regularly.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Verify Links and Senders</strong>
+                    <small>Check suspicious messages before clicking.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Secure Your Wi-Fi Connection</strong>
+                    <small>Use trusted networks when accessing important accounts.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Review Privacy Settings</strong>
+                    <small>Control who can view your personal information.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Back Up Important Files</strong>
+                    <small>Keep copies of important school documents.</small>
+                </span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox">
+                <span>
+                    <strong>Log Out on Shared Devices</strong>
+                    <small>Never leave your accounts open on public computers.</small>
+                </span>
+            </label>
+
+        </div>
+    </div>
+</section>
+
+<style>
+/* CHECKLIST CARD */
+.checklist-card {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #eadde3;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.checklist-card h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #49303e;
+}
+
+/* PROGRESS BAR */
+.progress-track {
+    width: 100%;
+    height: 10px;
+    background: #f1e5eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #c04b78;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#progress-label {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin: 12px 0 20px;
+}
+
+/* CHECKLIST ROWS */
+.check-items {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 17px 10px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #eadde3;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.check-item:last-child {
+    border-bottom: none;
+}
+
+.check-item:hover {
+    background: #fff5f8;
+}
+
+/* CHECKBOX */
+.check-item input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    accent-color: #c04b78;
+    cursor: pointer;
+}
+
+/* CHECKLIST TEXT */
+.check-item span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    line-height: 1.5;
+}
+
+.check-item strong {
+    font-size: 15px;
+    color: #49303e;
+}
+
+.check-item small {
+    font-size: 13px;
+    color: #777;
+}
+
+/* COMPLETED ITEM */
+.check-item:has(input:checked) strong {
+    color: #999;
+    text-decoration: line-through;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .checklist-card {
+        padding: 18px;
+    }
+
+    .check-item {
+        padding: 14px 5px;
+    }
+}
+</style>
+
+<script>
+// CYBERSECURITY CHECKLIST PROGRESS
+const checkboxes = document.querySelectorAll(
+    '.check-item input[type="checkbox"]'
+);
+
+const progressFill = document.getElementById('progress-fill');
+const progressLabel = document.getElementById('progress-label');
+
+function updateProgress() {
+    const completed = document.querySelectorAll(
+        '.check-item input[type="checkbox"]:checked'
+    ).length;
+
+    const total = checkboxes.length;
+    const percentage = (completed / total) * 100;
+
+    progressFill.style.width = percentage + '%';
+    progressLabel.textContent =
+        completed + ' of ' + total + ' completed';
+}
+
+checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', updateProgress);
+});
+
+updateProgress();
+</script>
+
+    <section class="section references-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">TRUSTED SOURCES</p>
+                <h2>Learn More About Cybersecurity.</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>CISA</h3>
+                    <p>
+                        Learn about cybersecurity awareness,
+                        passwords, and phishing prevention.
+                    </p>
+                    <a class="btn" href="https://www.cisa.gov/secure-our-world"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit CISA →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Federal Trade Commission</h3>
+                    <p>
+                        Discover common online scams and
+                        ways to protect yourself.
+                    </p>
+                    <a class="btn" href="https://consumer.ftc.gov/scams"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit FTC →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>National Institute of Standards and Technology</h3>
+                    <p>
+                        Explore cybersecurity information
+                        and security guidelines.
+                    </p>
+                    <a class="btn" href="https://www.nist.gov/cybersecurity"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit NIST →
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>IS 111 | Introduction to Computing | Final Project</p>
+    <p>Group Members: MORALES, SANTILLAN, TERMOSO </p>
+    <p>© 2026 CyberWise. Educational Website.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

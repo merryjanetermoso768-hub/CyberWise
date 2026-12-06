@@ -1,0 +1,181 @@
+
+/* GENERAL WEBSITE DESIGN */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF1F5;
+    color: #831843;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* NAVIGATION BAR WITH HEADER IMAGE */
+.navbar {
+    background:
+        linear-gradient(rgba(131, 24, 67, 0.25),
+                        rgba(131, 24, 67, 0.25)),
+        url("images/header-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+
+.logo {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.navbar a:hover {
+    color: #FBCFE8;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: #FBCFE8;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    color: #831843;
+    font-size: 40px;
+}
+
+.hero p {
+    color: #9D174D;
+    font-size: 18px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background-color: #EC4899;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #9D174D;
+}
+
+/* CONTENT SECTIONS */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* INFORMATION CARDS */
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #FBCFE8;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 15px;
+    box-shadow: 0 4px 10px rgba(157, 23, 77, 0.10);
+}
+
+.card h3 {
+    color: #EC4899;
+}
+
+
+/* FOOTER WITH IMAGE */
+footer {
+    background-image: url(images/footer-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* CHECKLIST */
+input[type="checkbox"] {
+    accent-color: #EC4899;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        margin: 10px 0;
+    }
+}
+/* WEBSITE TITLE */
+.logo {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* MAIN PAGE TITLE */
+.hero h1 {
+    color: #831843;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* CYBERWISE LOGO */
+.logo {
+    display: inline-block;
+    color: #FFFFFF;
+    background-color: #EC4899;
+    border: 2px solid #F9A8D4;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 10px rgba(236, 72, 153, 0.3);
+}
+
+/* REMOVE BLUE LINK COLOR AND UNDERLINE */
+.logo:link,
+.logo:visited,
+.logo:hover,
+.logo:active {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* NAVIGATION LINKS */
+.nav-links a {
+    color: #831843;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #EC4899;
+}
